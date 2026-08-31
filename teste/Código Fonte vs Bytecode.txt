@@ -1,0 +1,35 @@
+Código-Fonte vs. Bytecode (Código Intermediário)
+
+Código-Fonte (.java): É o código que você escreve em texto puro (como public class Main { ... }). Ele é compreensível para humanos, mas os computadores não conseguem executá-lo diretamente.
+
+Bytecode (.class): Quando você compila o código-fonte usando o javac, ele é transformado em bytecode. O bytecode é uma linguagem de baixo nível otimizada, mas não é código de máquina específico de nenhum processador (Windows, Mac ou Linux). Ele é o "código intermediário" universal do Java.
+
+JVM (Java Virtual Machine)
+
+É a máquina virtual responsável por ler e executar o bytecode.
+
+Ela funciona como um "tradutor em tempo real" (Just-In-Time Compiler - JIT): pega o bytecode universal e o converte em instruções nativas do sistema operacional onde está rodando.
+
+É a JVM que garante o pilar "Write Once, Run Anywhere" (Escreva uma vez, execute em qualquer lugar).
+
+JRE (Java Runtime Environment)
+
+É o ambiente necessário apenas para rodar aplicações Java finalizadas no computador do usuário.
+
+O que vem dentro: Contém a JVM + as bibliotecas padrão do Java (arquivos de suporte que o programa precisa para funcionar, como manipulação de texto, datas, etc.).
+
+Nota: A JRE não contém o compilador javac nem ferramentas para criar novos programas.
+
+JDK (Java Development Kit)
+
+É o pacote completo necessário para desenvolver e criar softwares em Java.
+
+O que vem dentro: Contém tudo da JRE (JVM + Bibliotecas) + as ferramentas de desenvolvimento, principalmente o compilador javac e o depurador (debugger).
+
+A relação de inclusão é: JDK = JRE + Ferramentas de Desenvolvimento (javac).
+
+IDE (Integrated Development Environment)
+
+É o software onde o programador digita o código (como VS Code, IntelliJ IDEA ou Eclipse).
+
+Ela facilita o trabalho oferecendo autocompletar de código, destaque de sintaxe, detecção de erros em tempo real e integração direta com o JDK para compilar e rodar o projeto com apenas um clique.
